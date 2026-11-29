@@ -1,6 +1,6 @@
 {
-    "dateRange": "November 22 - December 5, 2026",
-    "updated": "November 22, 2026",
+    "dateRange": "November 29 - December 13, 2026",
+    "updated": "November 29, 2026",
     "feedback": {},
     "wishlist": [],
     "previousIds": [
@@ -254,7 +254,16 @@
         "aker-japanese-fine-dining",
         "francks-holladay-dining",
         "emigration-canyon-scenic-drive-fall",
-        "rounds-mini-golf-slc"
+        "rounds-mini-golf-slc",
+        "mammoth-winnipeg-dec2-monday",
+        "christkindlmarkt-slc-german-market-dec2",
+        "jonas-brothers-delta-dec7",
+        "beauty-beast-broadway-dec8",
+        "mammoth-stlouis-dec10-wednesday",
+        "ballet-west-nutcracker-dec10-thursday",
+        "jazz-denver-dec12-friday",
+        "craft-lake-city-market-dec12",
+        "ballet-west-nutcracker-dec13-saturday"
     ],
     "scheduled": [
         {
@@ -405,6 +414,135 @@
                     "where": "Temple Square — 50 W North Temple, Salt Lake City, UT 84150",
                     "reservation": "none",
                     "link": "https://www.visitsaltlake.com/"
+                }
+            ]
+        },
+        {
+            "date": "2026-12-02",
+            "dates": [
+                {
+                    "id": "mammoth-winnipeg-dec2-monday",
+                    "name": "Utah Mammoth vs Winnipeg Jets — MONDAY NIGHT HOCKEY",
+                    "price": "$30 - $75/ticket",
+                    "desc": "You LOVED hockey (5 stars)! Fast-paced NHL action with thrilling plays, passionate fans, and electric Delta Center energy. Perfect evening date with intense athletic excitement!",
+                    "start": "7:30 PM",
+                    "duration": "2.5 - 3 hrs",
+                    "where": "Delta Center — 301 W South Temple, Salt Lake City, UT 84101",
+                    "reservation": "recommended",
+                    "link": "https://www.utahhockeyclub.com/"
+                },
+                {
+                    "id": "christkindlmarkt-slc-german-market-dec2",
+                    "name": "Christkindlmarkt SLC — Authentic Bavarian Christmas Market (RUNS DEC 2-5)",
+                    "price": "Free admission + food/crafts",
+                    "desc": "Authentic German-style holiday market with festive vendors, traditional holiday food (mulled wine, roasted chestnuts, schnitzel), handmade crafts, and seasonal decorations. Twinkling lights, carousel, holiday charm for couples' festive exploration!",
+                    "start": "11:00 AM - 8:00 PM",
+                    "duration": "2 - 3 hrs",
+                    "where": "This Is The Place Heritage Park — 2601 E. Sunnyside Ave, Salt Lake City, UT 84108",
+                    "reservation": "none",
+                    "link": "https://christkindlmarkt-slc.com/"
+                }
+            ]
+        },
+        {
+            "date": "2026-12-07",
+            "dates": [
+                {
+                    "id": "jonas-brothers-delta-dec7",
+                    "name": "Jonas Brothers — The Burning Up Tour (SUNDAY CONCERT!)",
+                    "price": "$68 - $147+/ticket",
+                    "desc": "High-energy pop concert with iconic Jonas Brothers hits, modern production, and incredible stage presence. Fun, upbeat evening with great crowd energy and sing-along moments!",
+                    "start": "7:30 PM",
+                    "duration": "2 - 2.5 hrs",
+                    "where": "Delta Center — 301 W South Temple, Salt Lake City, UT 84101",
+                    "reservation": "required",
+                    "link": "https://www.livenation.com/"
+                }
+            ]
+        },
+        {
+            "date": "2026-12-08",
+            "dates": [
+                {
+                    "id": "beauty-beast-broadway-dec8",
+                    "name": "Disney's Beauty and the Beast — Broadway Production (OPENS DEC 8!)",
+                    "price": "$75 - $150+/ticket",
+                    "desc": "You LOVED Phantom of the Opera (5 stars)! Disney's first North American Broadway tour in 25+ years. Magical storytelling, stunning choreography, iconic music, beautiful sets. Perfect romantic theatrical experience!",
+                    "start": "7:30 PM",
+                    "duration": "2.5 - 3 hrs",
+                    "where": "George S. and Dolores Dore Eccles Theater — 131 S Main St, Salt Lake City, UT 84101",
+                    "reservation": "required",
+                    "link": "https://saltlakecity.broadway.com/"
+                }
+            ]
+        },
+        {
+            "date": "2026-12-10",
+            "dates": [
+                {
+                    "id": "mammoth-stlouis-dec10-wednesday",
+                    "name": "Utah Mammoth vs St. Louis Blues — WEDNESDAY NIGHT HOCKEY",
+                    "price": "$30 - $75/ticket",
+                    "desc": "You LOVED hockey (5 stars)! Fast-paced NHL action against a divisional rival. Thrilling plays, passionate fans, electric Delta Center atmosphere. Perfect midweek sports date!",
+                    "start": "7:30 PM",
+                    "duration": "2.5 - 3 hrs",
+                    "where": "Delta Center — 301 W South Temple, Salt Lake City, UT 84101",
+                    "reservation": "recommended",
+                    "link": "https://www.utahhockeyclub.com/"
+                },
+                {
+                    "id": "ballet-west-nutcracker-dec10-thursday",
+                    "name": "Ballet West: 'The Nutcracker' — Professional Ballet (THURSDAY EVENING)",
+                    "price": "$40 - $75/ticket",
+                    "desc": "You LOVED Phantom of the Opera (5 stars)! Evening performance of the iconic Nutcracker. Stunning choreography, magical sets, beautiful storytelling. Perfect romantic theatre date!",
+                    "start": "7:00 PM",
+                    "duration": "2 - 2.5 hrs",
+                    "where": "Janet Quinney Lawson Capitol Theatre — 50 W 200 South, Salt Lake City, UT 84101",
+                    "reservation": "required",
+                    "link": "https://www.arttix.org/"
+                }
+            ]
+        },
+        {
+            "date": "2026-12-12",
+            "dates": [
+                {
+                    "id": "jazz-denver-dec12-friday",
+                    "name": "Utah Jazz vs Denver Nuggets — FRIDAY NIGHT BASKETBALL!",
+                    "price": "$35 - $85/ticket",
+                    "desc": "You LOVED Jazz games (4 stars)! Perfect Friday night with fast-paced NBA action against the defending champs. Great crowd energy, exciting plays, ultimate date night sports experience!",
+                    "start": "7:30 PM",
+                    "duration": "2.5 - 3 hrs",
+                    "where": "Delta Center — 301 W South Temple, Salt Lake City, UT 84101",
+                    "reservation": "recommended",
+                    "link": "https://www.utahjazz.com/schedule"
+                },
+                {
+                    "id": "craft-lake-city-market-dec12",
+                    "name": "Craft Lake City Holiday Market — 300+ Artisans (SATURDAY/SUNDAY DEC 12-13)",
+                    "price": "Free - $5 admission",
+                    "desc": "You LOVED exploration at Rockport Reservoir (5 stars)! Massive market with 300+ local artisans and makers showcasing handmade crafts, art, jewelry, home décor, and unique holiday gifts. Perfect afternoon for discovery and finding special treasures together!",
+                    "start": "10:00 AM - 6:00 PM",
+                    "duration": "2 - 4 hrs",
+                    "where": "Mountain America Expo Center — Sandy, UT 84070",
+                    "reservation": "none",
+                    "link": "https://www.craftlakecity.com/"
+                }
+            ]
+        },
+        {
+            "date": "2026-12-13",
+            "dates": [
+                {
+                    "id": "ballet-west-nutcracker-dec13-saturday",
+                    "name": "Ballet West: 'The Nutcracker' — Professional Ballet (SATURDAY MATINEE)",
+                    "price": "$40 - $75/ticket",
+                    "desc": "You LOVED Phantom of the Opera (5 stars)! Afternoon performance of the iconic Nutcracker. Stunning choreography, magical sets, beautiful storytelling. Perfect romantic Saturday date!",
+                    "start": "5:00 PM",
+                    "duration": "2 - 2.5 hrs",
+                    "where": "Janet Quinney Lawson Capitol Theatre — 50 W 200 South, Salt Lake City, UT 84101",
+                    "reservation": "required",
+                    "link": "https://www.arttix.org/"
                 }
             ]
         }
