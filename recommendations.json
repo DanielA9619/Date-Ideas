@@ -1,9 +1,16 @@
 {
-    "dateRange": "December 6 - December 20, 2026",
-    "updated": "December 6, 2026",
+    "dateRange": "December 13 - December 26, 2026",
+    "updated": "December 13, 2026",
     "feedback": {},
     "wishlist": [],
     "previousIds": [
+        "mammoth-islanders-dec14-sunday",
+        "mammoth-hurricanes-dec19-saturday",
+        "luminaria-thanksgiving-point-dec19",
+        "muppet-christmas-carol-symphony-dec22",
+        "log-haven-dinner-dec22",
+        "mannheim-steamroller-christmas-dec26",
+        "jazz-indiana-dec26-saturday",
         "jazz-lakers-nov23-monday",
         "jazz-denver-nba-cup-nov27",
         "jazz-suns-nov29-sunday",
@@ -285,232 +292,6 @@
     ],
     "scheduled": [
         {
-            "date": "2026-12-06",
-            "dates": [
-                {
-                    "id": "mammoth-colorado-dec6-saturday",
-                    "name": "Utah Mammoth vs Colorado Avalanche — SATURDAY NIGHT HOCKEY",
-                    "price": "$35 - $80/ticket",
-                    "desc": "You LOVED hockey (5 stars)! Saturday night NHL showdown against the Avalanche with intense playoff-caliber matchups. Perfect Saturday sports date with high-energy action and thrilling plays!",
-                    "start": "7:30 PM",
-                    "duration": "2.5 - 3 hrs",
-                    "where": "Delta Center — 301 W South Temple, Salt Lake City, UT 84101",
-                    "reservation": "recommended",
-                    "link": "https://www.utahhockeyclub.com/"
-                },
-                {
-                    "id": "temple-square-lights-walking-dec6",
-                    "name": "Temple Square Evening Stroll — 1+ Million Holiday Lights",
-                    "price": "Free",
-                    "desc": "You LOVED exploration at Rockport Reservoir (5 stars)! Over 1 million twinkling lights create a magical holiday wonderland. Perfect evening for a romantic walk, taking couple photos, and absorbing the festive atmosphere. Pairs well with hot cocoa or cider!",
-                    "start": "5:00 PM - 10:00 PM",
-                    "duration": "1 - 2 hrs",
-                    "where": "Temple Square — 50 W North Temple, Salt Lake City, UT 84150",
-                    "reservation": "none",
-                    "link": "https://www.visitsaltlake.com/"
-                }
-            ]
-        },
-        {
-            "date": "2026-12-07",
-            "dates": [
-                {
-                    "id": "jonas-brothers-delta-dec7",
-                    "name": "Jonas Brothers — The Burning Up Tour (SUNDAY CONCERT!)",
-                    "price": "$68 - $147+/ticket",
-                    "desc": "High-energy pop concert with iconic Jonas Brothers hits, modern production, and incredible stage presence. Fun, upbeat evening with great crowd energy and sing-along moments!",
-                    "start": "7:30 PM",
-                    "duration": "2 - 2.5 hrs",
-                    "where": "Delta Center — 301 W South Temple, Salt Lake City, UT 84101",
-                    "reservation": "required",
-                    "link": "https://www.livenation.com/"
-                }
-            ]
-        },
-        {
-            "date": "2026-12-08",
-            "dates": [
-                {
-                    "id": "beauty-beast-broadway-dec8",
-                    "name": "Disney's Beauty and the Beast — Broadway Production (OPENS DEC 8!)",
-                    "price": "$75 - $150+/ticket",
-                    "desc": "You LOVED Phantom of the Opera (5 stars)! Disney's first North American Broadway tour in 25+ years. Magical storytelling, stunning choreography, iconic music, beautiful sets. Perfect romantic theatrical experience!",
-                    "start": "7:30 PM",
-                    "duration": "2.5 - 3 hrs",
-                    "where": "George S. and Dolores Dore Eccles Theater — 131 S Main St, Salt Lake City, UT 84101",
-                    "reservation": "required",
-                    "link": "https://saltlakecity.broadway.com/"
-                }
-            ]
-        },
-        {
-            "date": "2026-12-09",
-            "dates": [
-                {
-                    "id": "jazz-warriors-dec9-tuesday",
-                    "name": "Utah Jazz vs Golden State Warriors — TUESDAY NIGHT BASKETBALL",
-                    "price": "$40 - $90/ticket",
-                    "desc": "You LOVED Jazz games (4 stars)! Exciting Tuesday night matchup against the Warriors. Fast-paced NBA action, thrilling moments, and excellent court-side energy. Perfect mid-week sports date!",
-                    "start": "7:00 PM",
-                    "duration": "2.5 - 3 hrs",
-                    "where": "Delta Center — 301 W South Temple, Salt Lake City, UT 84101",
-                    "reservation": "recommended",
-                    "link": "https://www.utahjazz.com/schedule"
-                },
-                {
-                    "id": "tree-room-dinner-dec9",
-                    "name": "The Tree Room at Sundance — Alpine Fine Dining & Holiday Elegance",
-                    "price": "$110 - $180 for two",
-                    "desc": "Elevated American cuisine with stunning mountain views and cozy holiday ambiance. Seasonal menu, exceptional service, romantic forest setting. Perfect upscale evening escape before or after Jazz game!",
-                    "start": "5:30 PM - 6:30 PM",
-                    "duration": "2.5 - 3 hrs",
-                    "where": "The Tree Room — Sundance Resort, 8841 Alpine Loop Rd, Sundance, UT 84604",
-                    "reservation": "required",
-                    "link": "https://www.sundanceresort.com/dining/"
-                }
-            ]
-        },
-        {
-            "date": "2026-12-10",
-            "dates": [
-                {
-                    "id": "mammoth-stlouis-dec10-wednesday",
-                    "name": "Utah Mammoth vs St. Louis Blues — WEDNESDAY NIGHT HOCKEY",
-                    "price": "$30 - $75/ticket",
-                    "desc": "You LOVED hockey (5 stars)! Fast-paced NHL action against a divisional rival. Thrilling plays, passionate fans, electric Delta Center atmosphere. Perfect midweek sports date!",
-                    "start": "7:30 PM",
-                    "duration": "2.5 - 3 hrs",
-                    "where": "Delta Center — 301 W South Temple, Salt Lake City, UT 84101",
-                    "reservation": "recommended",
-                    "link": "https://www.utahhockeyclub.com/"
-                },
-                {
-                    "id": "ballet-west-nutcracker-dec10-thursday",
-                    "name": "Ballet West: 'The Nutcracker' — Professional Ballet (THURSDAY EVENING)",
-                    "price": "$40 - $75/ticket",
-                    "desc": "You LOVED Phantom of the Opera (5 stars)! Evening performance of the iconic Nutcracker. Stunning choreography, magical sets, beautiful storytelling. Perfect romantic theatre date!",
-                    "start": "7:00 PM",
-                    "duration": "2 - 2.5 hrs",
-                    "where": "Janet Quinney Lawson Capitol Theatre — 50 W 200 South, Salt Lake City, UT 84101",
-                    "reservation": "required",
-                    "link": "https://www.arttix.org/"
-                }
-            ]
-        },
-        {
-            "date": "2026-12-11",
-            "dates": [
-                {
-                    "id": "luminaria-thanksgiving-point-dec11",
-                    "name": "Luminaria at Thanksgiving Point — 10+ Million Holiday Lights (FRIDAY NIGHT!)",
-                    "price": "$25 - $40",
-                    "desc": "You LOVED exploration at Rockport Reservoir (5 stars)! Stunning light display transforms 50 acres into an enchanted holiday wonderland. Walk through interactive light installations, take romantic photos, perfect Friday evening exploration!",
-                    "start": "5:00 PM - 10:00 PM",
-                    "duration": "2 - 3 hrs",
-                    "where": "Ashton Gardens at Thanksgiving Point — 3003 Thanksgiving Way, Lehi, UT 84062",
-                    "reservation": "recommended",
-                    "link": "https://thanksgivingpoint.org/luminaria/"
-                },
-                {
-                    "id": "log-haven-dinner-dec11",
-                    "name": "Log Haven — Mountain Fine Dining with Holiday Menu (FRIDAY DINNER)",
-                    "price": "$120 - $180 for two",
-                    "desc": "Sophisticated alpine fine dining in scenic Millcreek Canyon with seasonal holiday menu. Cool mountain air, exceptional service, romantic ambiance. Perfect pre-Luminaria or post-dinner evening!",
-                    "start": "5:30 PM - 6:30 PM",
-                    "duration": "2 - 2.5 hrs",
-                    "where": "Log Haven — 6451 Mill Canyon Rd, Salt Lake City, UT 84121",
-                    "reservation": "required",
-                    "link": "https://www.log-haven.com/"
-                }
-            ]
-        },
-        {
-            "date": "2026-12-07",
-            "dates": [
-                {
-                    "id": "jonas-brothers-delta-dec7",
-                    "name": "Jonas Brothers — The Burning Up Tour (SUNDAY CONCERT!)",
-                    "price": "$68 - $147+/ticket",
-                    "desc": "High-energy pop concert with iconic Jonas Brothers hits, modern production, and incredible stage presence. Fun, upbeat evening with great crowd energy and sing-along moments!",
-                    "start": "7:30 PM",
-                    "duration": "2 - 2.5 hrs",
-                    "where": "Delta Center — 301 W South Temple, Salt Lake City, UT 84101",
-                    "reservation": "required",
-                    "link": "https://www.livenation.com/"
-                }
-            ]
-        },
-        {
-            "date": "2026-12-08",
-            "dates": [
-                {
-                    "id": "beauty-beast-broadway-dec8",
-                    "name": "Disney's Beauty and the Beast — Broadway Production (OPENS DEC 8!)",
-                    "price": "$75 - $150+/ticket",
-                    "desc": "You LOVED Phantom of the Opera (5 stars)! Disney's first North American Broadway tour in 25+ years. Magical storytelling, stunning choreography, iconic music, beautiful sets. Perfect romantic theatrical experience!",
-                    "start": "7:30 PM",
-                    "duration": "2.5 - 3 hrs",
-                    "where": "George S. and Dolores Dore Eccles Theater — 131 S Main St, Salt Lake City, UT 84101",
-                    "reservation": "required",
-                    "link": "https://saltlakecity.broadway.com/"
-                }
-            ]
-        },
-        {
-            "date": "2026-12-10",
-            "dates": [
-                {
-                    "id": "mammoth-stlouis-dec10-wednesday",
-                    "name": "Utah Mammoth vs St. Louis Blues — WEDNESDAY NIGHT HOCKEY",
-                    "price": "$30 - $75/ticket",
-                    "desc": "You LOVED hockey (5 stars)! Fast-paced NHL action against a divisional rival. Thrilling plays, passionate fans, electric Delta Center atmosphere. Perfect midweek sports date!",
-                    "start": "7:30 PM",
-                    "duration": "2.5 - 3 hrs",
-                    "where": "Delta Center — 301 W South Temple, Salt Lake City, UT 84101",
-                    "reservation": "recommended",
-                    "link": "https://www.utahhockeyclub.com/"
-                },
-                {
-                    "id": "ballet-west-nutcracker-dec10-thursday",
-                    "name": "Ballet West: 'The Nutcracker' — Professional Ballet (THURSDAY EVENING)",
-                    "price": "$40 - $75/ticket",
-                    "desc": "You LOVED Phantom of the Opera (5 stars)! Evening performance of the iconic Nutcracker. Stunning choreography, magical sets, beautiful storytelling. Perfect romantic theatre date!",
-                    "start": "7:00 PM",
-                    "duration": "2 - 2.5 hrs",
-                    "where": "Janet Quinney Lawson Capitol Theatre — 50 W 200 South, Salt Lake City, UT 84101",
-                    "reservation": "required",
-                    "link": "https://www.arttix.org/"
-                }
-            ]
-        },
-        {
-            "date": "2026-12-12",
-            "dates": [
-                {
-                    "id": "jazz-denver-dec12-friday",
-                    "name": "Utah Jazz vs Denver Nuggets — FRIDAY NIGHT BASKETBALL!",
-                    "price": "$35 - $85/ticket",
-                    "desc": "You LOVED Jazz games (4 stars)! Perfect Friday night with fast-paced NBA action against the defending champs. Great crowd energy, exciting plays, ultimate date night sports experience!",
-                    "start": "7:30 PM",
-                    "duration": "2.5 - 3 hrs",
-                    "where": "Delta Center — 301 W South Temple, Salt Lake City, UT 84101",
-                    "reservation": "recommended",
-                    "link": "https://www.utahjazz.com/schedule"
-                },
-                {
-                    "id": "350-main-dinner-dec12",
-                    "name": "350 Main — Park City Fine Dining (FRIDAY DINNER BEFORE GAME)",
-                    "price": "$100 - $160 for two",
-                    "desc": "Refined globally-influenced New American cuisine in elegant Park City setting. Holiday specials, signature cocktails, impressive wine selection. Perfect pre-game dinner escapeade to Park City!",
-                    "start": "5:00 PM - 6:00 PM",
-                    "duration": "2 - 2.5 hrs",
-                    "where": "350 Main — 350 Main St, Park City, UT 84060",
-                    "reservation": "required",
-                    "link": "https://350main.com/"
-                }
-            ]
-        },
-        {
             "date": "2026-12-13",
             "dates": [
                 {
@@ -541,58 +322,15 @@
             "date": "2026-12-14",
             "dates": [
                 {
-                    "id": "jazz-spurs-dec14-sunday",
-                    "name": "Utah Jazz vs San Antonio Spurs — SUNDAY AFTERNOON BASKETBALL",
+                    "id": "mammoth-islanders-dec14-sunday",
+                    "name": "Utah Mammoth vs NY Islanders — SUNDAY AFTERNOON HOCKEY (NEW NHL TEAM!)",
                     "price": "$35 - $80/ticket",
-                    "desc": "You LOVED Jazz games (4 stars)! Perfect Sunday afternoon with fast-paced NBA action. Thrilling courtside chemistry, exciting plays, great crowd energy. Ideal end-of-weekend sports experience!",
+                    "desc": "You LOVED hockey (5 stars)! Utah's brand-new NHL Mammoth take on the Islanders in an exciting Sunday matchup. Fast-paced action, thrilling plays, electric Delta Center energy. This is the new era of Utah hockey!",
                     "start": "3:00 PM",
                     "duration": "2.5 - 3 hrs",
                     "where": "Delta Center — 301 W South Temple, Salt Lake City, UT 84101",
                     "reservation": "recommended",
-                    "link": "https://www.utahjazz.com/schedule"
-                }
-            ]
-        },
-        {
-            "date": "2026-12-15",
-            "dates": [
-                {
-                    "id": "mammoth-rangers-dec15-monday",
-                    "name": "Utah Mammoth vs New York Rangers — MONDAY NIGHT HOCKEY",
-                    "price": "$35 - $85/ticket",
-                    "desc": "You LOVED hockey (5 stars)! Monday night NHL matchup against the iconic Rangers. Fast-paced action, thrilling plays, electric Delta Center energy. Perfect start-of-week sports date!",
-                    "start": "7:30 PM",
-                    "duration": "2.5 - 3 hrs",
-                    "where": "Delta Center — 301 W South Temple, Salt Lake City, UT 84101",
-                    "reservation": "recommended",
                     "link": "https://www.utahhockeyclub.com/"
-                }
-            ]
-        },
-        {
-            "date": "2026-12-16",
-            "dates": [
-                {
-                    "id": "beauty-beast-broadway-dec16",
-                    "name": "Disney's Beauty and the Beast — Broadway Production (TUESDAY PERFORMANCE)",
-                    "price": "$75 - $150+/ticket",
-                    "desc": "You LOVED Phantom of the Opera (5 stars)! Disney's magical Broadway production continues through December. Stunning choreography, enchanting storytelling, iconic music. Perfect magical evening together!",
-                    "start": "7:30 PM",
-                    "duration": "2.5 - 3 hrs",
-                    "where": "George S. and Dolores Dore Eccles Theater — 131 S Main St, Salt Lake City, UT 84101",
-                    "reservation": "required",
-                    "link": "https://saltlakecity.broadway.com/"
-                },
-                {
-                    "id": "current-fish-dinner-dec16",
-                    "name": "Current Fish & Oyster — Upscale Seafood Dining (TUESDAY DINNER)",
-                    "price": "$85 - $140 for two",
-                    "desc": "Contemporary seafood-focused modern American bistro with beautiful oysters, fresh fish, and seasonal preparations. Extensive wine list, sophisticated casual atmosphere. Perfect pre-show dinner!",
-                    "start": "5:30 PM - 6:30 PM",
-                    "duration": "2 - 2.5 hrs",
-                    "where": "Current Fish & Oyster — Salt Lake City, UT 84101",
-                    "reservation": "required",
-                    "link": "https://www.currentfishandoyster.com/"
                 }
             ]
         },
@@ -627,22 +365,22 @@
             "date": "2026-12-19",
             "dates": [
                 {
-                    "id": "ballet-west-nutcracker-dec19",
-                    "name": "Ballet West: 'The Nutcracker' — Professional Ballet (SATURDAY MATINEE)",
-                    "price": "$40 - $75/ticket",
-                    "desc": "You LOVED Phantom of the Opera (5 stars)! Afternoon performance of the classic Nutcracker with stunning choreography, magical sets, beautiful storytelling. Perfect romantic Saturday date!",
-                    "start": "2:00 PM",
-                    "duration": "2 - 2.5 hrs",
-                    "where": "Janet Quinney Lawson Capitol Theatre — 50 W 200 South, Salt Lake City, UT 84101",
-                    "reservation": "required",
-                    "link": "https://www.arttix.org/"
+                    "id": "mammoth-hurricanes-dec19-saturday",
+                    "name": "Utah Mammoth vs Carolina Hurricanes — SATURDAY NIGHT HOCKEY (RIVALRY MATCH!)",
+                    "price": "$40 - $90/ticket",
+                    "desc": "You LOVED hockey (5 stars)! Saturday night NHL showdown with high-energy hockey action. The Mammoth bring electric Delta Center atmosphere with exciting plays and thrilling moments. Perfect date night!",
+                    "start": "7:30 PM",
+                    "duration": "2.5 - 3 hrs",
+                    "where": "Delta Center — 301 W South Temple, Salt Lake City, UT 84101",
+                    "reservation": "recommended",
+                    "link": "https://www.utahhockeyclub.com/"
                 },
                 {
-                    "id": "festive-stroll-luminaria-dec19",
-                    "name": "Luminaria at Thanksgiving Point — Festive Holiday Evening (SATURDAY NIGHT)",
+                    "id": "luminaria-thanksgiving-point-dec19",
+                    "name": "Luminaria at Thanksgiving Point — 10+ Million Holiday Lights (SATURDAY NIGHT OPTION)",
                     "price": "$25 - $40",
-                    "desc": "You LOVED exploration at Rockport Reservoir (5 stars)! 10+ million twinkling lights transform 50 acres into an enchanted holiday wonderland. Perfect Saturday evening for romantic walks, couple photos, and holiday magic!",
-                    "start": "6:00 PM - 10:00 PM",
+                    "desc": "You LOVED exploration at Rockport Reservoir (5 stars)! Stunning light display transforms 50 acres into an enchanted holiday wonderland. Walk through interactive light installations, take romantic photos, perfect Saturday evening exploration!",
+                    "start": "5:00 PM - 10:00 PM",
                     "duration": "2 - 3 hrs",
                     "where": "Ashton Gardens at Thanksgiving Point — 3003 Thanksgiving Way, Lehi, UT 84062",
                     "reservation": "recommended",
@@ -658,6 +396,60 @@
                     "name": "Utah Jazz vs LA Lakers — SUNDAY AFTERNOON BASKETBALL",
                     "price": "$35 - $85/ticket",
                     "desc": "You LOVED Jazz games (4 stars)! Perfect Sunday with classic NBA matchup against the Lakers. Fast-paced action, great crowd energy, exciting plays. Ideal end-of-week sports date!",
+                    "start": "3:00 PM",
+                    "duration": "2.5 - 3 hrs",
+                    "where": "Delta Center — 301 W South Temple, Salt Lake City, UT 84101",
+                    "reservation": "recommended",
+                    "link": "https://www.utahjazz.com/schedule"
+                }
+            ]
+        },
+        {
+            "date": "2026-12-22",
+            "dates": [
+                {
+                    "id": "muppet-christmas-carol-symphony-dec22",
+                    "name": "Utah Symphony: 'Disney's The Muppet Christmas Carol in Concert' (TUESDAY EVENING)",
+                    "price": "$35 - $80/ticket",
+                    "desc": "Fun, festive family-friendly concert with the beloved Muppet movie soundtrack performed live by the Utah Symphony. Classic holiday charm, nostalgia, and joyful music. Perfect holiday date night experience!",
+                    "start": "7:00 PM",
+                    "duration": "2 - 2.5 hrs",
+                    "where": "Maurice Abravanel Hall — 123 S State St, Salt Lake City, UT 84111",
+                    "reservation": "recommended",
+                    "link": "https://www.utahsymphony.org/"
+                },
+                {
+                    "id": "log-haven-dinner-dec22",
+                    "name": "Log Haven — Mountain Fine Dining (TUESDAY PRE-CONCERT DINNER)",
+                    "price": "$120 - $180 for two",
+                    "desc": "Sophisticated alpine fine dining in scenic Millcreek Canyon. Holiday seasonal menu, exceptional service, romantic forest setting. Perfect upscale dinner before evening symphony!",
+                    "start": "5:00 PM - 6:00 PM",
+                    "duration": "2 - 2.5 hrs",
+                    "where": "Log Haven — 6451 Mill Canyon Rd, Salt Lake City, UT 84121",
+                    "reservation": "required",
+                    "link": "https://www.log-haven.com/"
+                }
+            ]
+        },
+        {
+            "date": "2026-12-26",
+            "dates": [
+                {
+                    "id": "mannheim-steamroller-christmas-dec26",
+                    "name": "Mannheim Steamroller Christmas — Live Holiday Concert (SATURDAY MATINEE)",
+                    "price": "$50 - $100/ticket",
+                    "desc": "Festive live holiday concert featuring beloved Mannheim Steamroller Christmas classics and contemporary holiday songs. Uplifting, energetic performances with beautiful holiday atmosphere. Perfect post-Christmas celebration!",
+                    "start": "3:00 PM",
+                    "duration": "2 - 2.5 hrs",
+                    "where": "George S. and Dolores Dore Eccles Theater Delta Hall — 131 S Main St, Salt Lake City, UT 84101",
+                    "reservation": "recommended",
+                    "link": "https://www.arttix.org/"
+                },
+                {
+                    "id": "jazz-indiana-dec26-saturday",
+                    "name": "Utah Jazz vs Indiana Pacers — SATURDAY AFTERNOON BASKETBALL (POST-CHRISTMAS!)",
+                    "price": "$35 - $80/ticket",
+                    "desc": "You LOVED Jazz games (4 stars)! Perfect Saturday after-Christmas basketball with exciting NBA action. Great crowd energy, fun atmosphere, perfect way to celebrate the holiday weekend!",
                     "start": "3:00 PM",
                     "duration": "2.5 - 3 hrs",
                     "where": "Delta Center — 301 W South Temple, Salt Lake City, UT 84101",
